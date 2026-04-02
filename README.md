@@ -24,3 +24,5 @@ Kurulum
 3. "Paketlenmemiş öğe yükle" → klasörü seç
 Geliştirici: Yasin Aslan
 Lisans: MIT
+## İndir
+[![Download](https://img.shields.io/badge/İndir-ZIP-00ff88?style=for-the-badge)](https://github.com/KULLANICI/REPO/releases/latest/download/instabot-extension.zip)
