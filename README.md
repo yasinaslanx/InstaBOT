@@ -25,4 +25,4 @@ Kurulum
 Geliştirici: Yasin Aslan
 Lisans: MIT
 ## İndir
-[![Download](https://img.shields.io/badge/İndir-ZIP-00ff88?style=for-the-badge)](https://github.com/KULLANICI/REPO/releases/latest/download/instabot-extension.zip)
+[![Download](https://img.shields.io/badge/İndir-ZIP-brightgreen?style=for-the-badge)](https://github.com/yasinaslanx/InstaBOT/releases/download/v1.0/instabot-extension.zip)
